@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMyShow - Movie & Show Tickets</title>
+    <link rel="stylesheet" href="color.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>BookMyShow</h1>
+            <nav>
+                <a href="#movies">Movies</a>
+                <a href="#shows">Shows</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h2>Book Tickets for Movies & Shows</h2>
+            <p>Experience the best entertainment in town. Secure your seat now!</p>
+            <a href="#book" class="cta-btn">Book Now</a>
+        </div>
+    </section>
+    <section class="features" id="movies">
+        <div class="container">
+            <h3>Now Showing</h3>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1517602302552-471fe67acf66?auto=format&fit=crop&w=400&q=80" alt="Movie 1">
+                    <h4>Action Blockbuster</h4>
+                    <p>Thrilling action and adventure on the big screen.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Movie 2">
+                    <h4>Romantic Comedy</h4>
+                    <p>Laugh, love, and enjoy a heartwarming story.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="Show 1">
+                    <h4>Live Concert</h4>
+                    <p>Feel the energy of live music and performances.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="container">
+            <h3>About Us</h3>
+            <p>BookMyShow is your one-stop destination for booking tickets to the latest movies and live shows. Enjoy a seamless experience and never miss out on your favorite entertainment!</p>
+        </div>
+    </section>
+    <section class="book" id="book">
+        <div class="container">
+            <h3>Book Your Ticket</h3>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <select required>
+                    <option value="">Select Movie/Show</option>
+                    <option value="action">Action Blockbuster</option>
+                    <option value="romcom">Romantic Comedy</option>
+                    <option value="concert">Live Concert</option>
+                </select>
+                <input type="date" required>
+                <button type="submit">Book Now</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 BookMyShow. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
